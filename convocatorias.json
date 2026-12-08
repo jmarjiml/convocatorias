@@ -1,5 +1,5 @@
 {
-  "updated": "06/12/2026",
+  "updated": "08/12/2026",
   "data": [
     {
       "orden": 1,
@@ -25,28 +25,39 @@
     },
     {
       "orden": 3,
-      "titulo": "Proyecto Enseñar para emprender, curso 2026-2027. Provincia de Santa Cruz de Tenerife",
-      "url": "https://www.gobiernodecanarias.org/educacion/web/programas-redes-educativas/convocatorias/ensenar-emprender/",
+      "titulo": "Proyecto Calles para todas: visibilizando las disidencias sexuales y de género de las zonas rurales de Canarias",
+      "url": "https://www.gobiernodecanarias.org/educacion/web/programas-redes-educativas/convocatorias/calles-para-todas/",
       "curso": "2026-2027",
-      "tipo": "Igualdad / Salud",
+      "tipo": "STEAM",
       "fuente": "Gobierno de Canarias",
-      "estado": "Lista provisional",
-      "estadoClave": "provisional",
-      "detalle": "Listado provisional publicado (periodo de reclamaciones/alegaciones)."
+      "estado": "Listado definitivo",
+      "estadoClave": "definitiva",
+      "detalle": "Listado definitivo publicado mediante resolución oficial."
     },
     {
       "orden": 4,
-      "titulo": "Proyecto Enseñar para emprender, curso 2026-2027. Provincia de Las Palmas",
-      "url": "https://www.gobiernodecanarias.org/educacion/web/programas-redes-educativas/convocatorias/ensenar-emprender-lp/",
+      "titulo": "Proyecto Enseñar para emprender, curso 2026-2027. Provincia de Santa Cruz de Tenerife",
+      "url": "https://www.gobiernodecanarias.org/educacion/web/programas-redes-educativas/convocatorias/ensenar-emprender/",
       "curso": "2026-2027",
-      "tipo": "Igualdad / Salud",
+      "tipo": "General",
       "fuente": "Gobierno de Canarias",
-      "estado": "Lista provisional",
-      "estadoClave": "provisional",
-      "detalle": "Listado provisional publicado (periodo de reclamaciones/alegaciones)."
+      "estado": "Matrícula abierta",
+      "estadoClave": "abierta",
+      "detalle": "⚡ Convocatoria publicada."
     },
     {
       "orden": 5,
+      "titulo": "Proyecto Enseñar para emprender, curso 2026-2027. Provincia de Las Palmas",
+      "url": "https://www.gobiernodecanarias.org/educacion/web/programas-redes-educativas/convocatorias/ensenar-emprender-lp/",
+      "curso": "2026-2027",
+      "tipo": "General",
+      "fuente": "Gobierno de Canarias",
+      "estado": "Matrícula abierta",
+      "estadoClave": "abierta",
+      "detalle": "⚡ Convocatoria publicada."
+    },
+    {
+      "orden": 6,
       "titulo": "Proyecto: Ciencia Show Canarias 2027, curso 2026-2027",
       "url": "https://www.gobiernodecanarias.org/educacion/web/programas-redes-educativas/convocatorias/proyecto-ciencia-show-canarias/",
       "curso": "2026-2027",
@@ -54,10 +65,10 @@
       "fuente": "Gobierno de Canarias",
       "estado": "Matrícula abierta",
       "estadoClave": "abierta",
-      "detalle": "⚡ Plazo de inscripción abierto hasta el 16/12/2026."
+      "detalle": "⚡ Convocatoria publicada."
     },
     {
-      "orden": 6,
+      "orden": 7,
       "titulo": "Proyecto CLILympics: Grand Slam, curso 2026-2027",
       "url": "https://www.gobiernodecanarias.org/educacion/web/programas-redes-educativas/convocatorias/clympics/",
       "curso": "2026-2027",
@@ -68,7 +79,7 @@
       "detalle": "⚡ Plazo de inscripción abierto hasta el 16/12/2026."
     },
     {
-      "orden": 7,
+      "orden": 8,
       "titulo": "Proyecto Science Discovery Expo: Learning Language Through Science Experiments, curso 2026-2027",
       "url": "https://www.gobiernodecanarias.org/educacion/web/programas-redes-educativas/convocatorias/proyecto_steam_discovery_expo/",
       "curso": "2026-2027",
@@ -79,7 +90,7 @@
       "detalle": "Listado provisional publicado (periodo de reclamaciones/alegaciones)."
     },
     {
-      "orden": 8,
+      "orden": 9,
       "titulo": "Proyecto Cultivating Futures: pedagogical gardens for language learning, curso 2026-2027",
       "url": "https://www.gobiernodecanarias.org/educacion/web/programas-redes-educativas/convocatorias/proyecto-cultivating-futures/",
       "curso": "2026-2027",
@@ -90,7 +101,7 @@
       "detalle": "Listado definitivo publicado mediante resolución oficial."
     },
     {
-      "orden": 9,
+      "orden": 10,
       "titulo": "Proyecto Memorias que hablan, curso 2026-2027",
       "url": "https://www.gobiernodecanarias.org/educacion/web/programas-redes-educativas/convocatorias/proyecto-memorias-que-hablan/",
       "curso": "2026-2027",
@@ -101,7 +112,7 @@
       "detalle": "Listado provisional publicado (periodo de reclamaciones/alegaciones)."
     },
     {
-      "orden": 10,
+      "orden": 11,
       "titulo": "Proyecto: Aulas innovadoras de Educación Patrimonial, curso 2026-2027",
       "url": "https://www.gobiernodecanarias.org/educacion/web/programas-redes-educativas/convocatorias/proyecto-aulas-innovadoras/",
       "curso": "2026-2027",
@@ -112,7 +123,7 @@
       "detalle": "Listado definitivo publicado mediante resolución oficial."
     },
     {
-      "orden": 11,
+      "orden": 12,
       "titulo": "Proyecto: Cazabulos Canarias, curso 2026-2027",
       "url": "https://www.gobiernodecanarias.org/educacion/web/programas-redes-educativas/convocatorias/proyecto-cazabulos/",
       "curso": "2026-2027",
@@ -123,7 +134,7 @@
       "detalle": "⚡ Plazo de inscripción abierto hasta el 14/12/2026."
     },
     {
-      "orden": 12,
+      "orden": 13,
       "titulo": "Proyecto Educar en justicia, curso 2026-2027",
       "url": "https://www.gobiernodecanarias.org/educacion/web/programas-redes-educativas/convocatorias/educar-en-justicia/",
       "curso": "2026-2027",
@@ -134,7 +145,7 @@
       "detalle": "⚡ Plazo de inscripción abierto hasta el 14/12/2026."
     },
     {
-      "orden": 13,
+      "orden": 14,
       "titulo": "Proyecto Job Shadow:aprendizaje entre iguales, curso 2026-2027",
       "url": "https://www.gobiernodecanarias.org/educacion/web/programas-redes-educativas/convocatorias/proyecto-jobshadow-aicle/",
       "curso": "2026-2027",
@@ -143,17 +154,6 @@
       "estado": "Matrícula abierta",
       "estadoClave": "abierta",
       "detalle": "⚡ Plazo de inscripción abierto hasta el 10/12/2026."
-    },
-    {
-      "orden": 14,
-      "titulo": "Proyecto Calles para todas: visibilizando las disidencias sexuales y de género de las zonas rurales de Canarias",
-      "url": "https://www.gobiernodecanarias.org/educacion/web/programas-redes-educativas/convocatorias/calles-para-todas/",
-      "curso": "2026-2027",
-      "tipo": "STEAM",
-      "fuente": "Gobierno de Canarias",
-      "estado": "Matrícula abierta",
-      "estadoClave": "abierta",
-      "detalle": "⚡ Plazo de inscripción abierto hasta el 07/12/2026."
     },
     {
       "orden": 15,
@@ -688,44 +688,44 @@
       "titulo": "Proyecto experimental: Un océano de posibilidades: surf inclusivo, curso 2025-2026",
       "url": "https://www.gobiernodecanarias.org/educacion/web/programas-redes-educativas/convocatorias/proyecto-un-oceano-de-posibilidades/",
       "curso": "2026-2027",
-      "tipo": "Igualdad / Salud",
+      "tipo": "General",
       "fuente": "Gobierno de Canarias",
-      "estado": "Instrucciones / Consulta",
-      "estadoClave": "otros",
-      "detalle": "Consulta las bases e instrucciones oficiales."
+      "estado": "Matrícula abierta",
+      "estadoClave": "abierta",
+      "detalle": "⚡ Convocatoria publicada."
     },
     {
       "orden": 64,
       "titulo": "Proyecto Huellas en verde, curso 2026-2027",
       "url": "https://www.gobiernodecanarias.org/educacion/web/programas-redes-educativas/convocatorias/proyecto-huellas-en-verde/",
       "curso": "2026-2027",
-      "tipo": "STEAM",
+      "tipo": "General",
       "fuente": "Gobierno de Canarias",
-      "estado": "Instrucciones / Consulta",
-      "estadoClave": "otros",
-      "detalle": "Consulta las bases e instrucciones oficiales."
+      "estado": "Matrícula abierta",
+      "estadoClave": "abierta",
+      "detalle": "⚡ Convocatoria publicada."
     },
     {
       "orden": 65,
       "titulo": "Proyecto: Con Voz Propia. Islas que suenan, curso 2025-2026",
       "url": "https://www.gobiernodecanarias.org/educacion/web/programas-redes-educativas/convocatorias/con_voz_propia/",
       "curso": "2026-2027",
-      "tipo": "STEAM",
+      "tipo": "General",
       "fuente": "Gobierno de Canarias",
-      "estado": "Plazo cerrado",
-      "estadoClave": "otros",
-      "detalle": "Plazo finalizado el 30/12/2025 (en baremación)."
+      "estado": "Matrícula abierta",
+      "estadoClave": "abierta",
+      "detalle": "⚡ Convocatoria publicada."
     },
     {
       "orden": 66,
       "titulo": "Programa EsTEla, curso 2025-2026",
       "url": "https://www.gobiernodecanarias.org/educacion/web/programas-redes-educativas/convocatorias/programa-estela/",
       "curso": "2026-2027",
-      "tipo": "STEAM",
+      "tipo": "General",
       "fuente": "Gobierno de Canarias",
-      "estado": "Plazo cerrado",
-      "estadoClave": "otros",
-      "detalle": "Plazo finalizado el 15/06/2026 (en baremación)."
+      "estado": "Matrícula abierta",
+      "estadoClave": "abierta",
+      "detalle": "⚡ Convocatoria publicada."
     },
     {
       "orden": 67,
@@ -734,9 +734,9 @@
       "curso": "2026-2027",
       "tipo": "Comunicación lingüística",
       "fuente": "Gobierno de Canarias",
-      "estado": "Listado definitivo",
-      "estadoClave": "definitiva",
-      "detalle": "Listado definitivo publicado mediante resolución oficial."
+      "estado": "Matrícula abierta",
+      "estadoClave": "abierta",
+      "detalle": "⚡ Convocatoria publicada."
     },
     {
       "orden": 68,
